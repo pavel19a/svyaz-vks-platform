@@ -1,0 +1,19 @@
+{
+  "name": "jitsi-education-platform",
+  "version": "1.0.0",
+  "description": "Платформа для проведения ВКС с онлайн голосованием",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "nodemon server/server.js",
+    "client": "npm start --prefix client",
+    "dev:full": "concurrently \"npm run dev\" \"npm run client\""
+  },
+  "keywords": ["jitsi", "webrtc", "education", "video-conference"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.2.0",
+    "nodemon": "^3.0.1"
+  }
+}
